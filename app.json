@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Farmo",
+    "slug": "farmo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF4E6"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF4E6"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
